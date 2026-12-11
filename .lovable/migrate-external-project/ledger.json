@@ -1,0 +1,9 @@
+[
+ {"capability":"code","source":"React+Vite SPA (react-router)","outcome":"port to TanStack Start routes","status":"verified","next_action":"port pages"},
+ {"capability":"schema","source":"none","outcome":"not applicable","status":"verified","next_action":null},
+ {"capability":"records","source":"static data files in src/data","outcome":"carried over as code","status":"verified","next_action":null},
+ {"capability":"auth","source":"none","outcome":"not applicable","status":"verified","next_action":null},
+ {"capability":"contact form","source":"POST to VITE_FORM_ENDPOINT (external, unset in archive)","outcome":"preserved","status":"pending","next_action":"user supplies endpoint URL"},
+ {"capability":"seo metadata","source":"index.html + usePageMeta, sitemap.xml, robots.txt","outcome":"route head() + public files","status":"verified","next_action":null},
+ {"capability":"secrets","source":"none","outcome":"none needed","status":"verified","next_action":null}
+]

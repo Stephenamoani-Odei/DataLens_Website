@@ -1,0 +1,2 @@
+import { Code2, Smartphone, BarChart3, Cloud, Workflow, Compass, GraduationCap, HeartPulse, Landmark, ShoppingCart, Truck, Building2, Store, Lightbulb, Users, TrendingUp, ShieldCheck, Handshake, Layers, Boxes, Gauge } from 'lucide-react';
+export const ICONS = { Code2, Smartphone, BarChart3, Cloud, Workflow, Compass, GraduationCap, HeartPulse, Landmark, ShoppingCart, Truck, Building2, Store, Lightbulb, Users, TrendingUp, ShieldCheck, Handshake, Layers, Boxes, Gauge };
